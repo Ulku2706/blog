@@ -1,0 +1,110 @@
+/* Genel Kutu Modeli ve Yazı Tipi */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #333;
+  background-color: #fafafa;
+  line-height: 1.6;
+}
+
+/* 4. Adım: Header Arka Plan ve Yazı Rengi */
+header {
+  background-color: #f4f4f4;
+  color: #333;
+  padding: 25px 20px;
+  text-align: center;
+  border-bottom: 1px solid #ccc;
+}
+
+header h1 {
+  margin: 0 0 8px 0;
+  font-size: 2rem;
+}
+
+header p {
+  margin: 0;
+  font-style: italic;
+  color: #555;
+}
+
+/* 1. Adım: Temel Container Stilleri */
+.container {
+  width: 90%;
+  margin: 20px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+}
+
+/* 2. ve 4. Adım: Sütun Float, Genişlik, Margin ve Arka Plan */
+.column {
+  float: left;
+  width: 30%;
+  margin: 1.66%;
+  padding: 18px;
+  background-color: #e2e2e2;
+  border-radius: 4px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.column:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+}
+
+.column h2,
+.column h3 {
+  margin-top: 0;
+  color: #222;
+  border-bottom: 1px solid #bbb;
+  padding-bottom: 6px;
+}
+
+/* 3. Adım: Float Temizleme (Clearfix) */
+.clearfix {
+  clear: both;
+}
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* 6. Adım: Grid Satır Yapısı */
+.row {
+  width: 100%;
+}
+
+/* 7. Adım: Post İçinde Görsel Etrafında Metin Kaydırma */
+.post img {
+  float: left;
+  width: 50%;
+  margin: 0 20px 15px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.post p {
+  margin-top: 0;
+  text-align: justify;
+}
+
+/* 5. Adım: Mobil Uyumluluk (Media Query) */
+@media (max-width: 768px) {
+  .column {
+    width: 100%;
+    float: none;
+    margin: 10px 0;
+  }
+
+  .post img {
+    width: 100%;
+    float: none;
+    margin: 0 0 15px 0;
+  }
+}
